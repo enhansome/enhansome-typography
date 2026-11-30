@@ -55,7 +55,7 @@ Curated list about digital typography.
 ## Assembly
 
 * [amigafonts](https://github.com/rewtnull/amigafonts) ⭐ 382 | 🐛 3 | 📅 2020-02-05 - Faithfully remade multi platform Amiga fonts in Amiga aspect.
-* [Fontraption](https://github.com/viler-int10h/Fontraption) ⭐ 124 | 🐛 4 | 🌐 Assembly | 📅 2024-09-07 - A tiny but powerful VGA text mode font editor for DOS.
+* [Fontraption](https://github.com/viler-int10h/Fontraption) ⭐ 125 | 🐛 4 | 🌐 Assembly | 📅 2024-09-07 - A tiny but powerful VGA text mode font editor for DOS.
 * [gb-vwf](https://github.com/ISSOtm/gb-vwf) ⚠️ Archived - A very powerful Variable-Width Font engine for the Game Boy & Game Boy Color.
 * [protracker-font](https://github.com/echolevel/protracker-font) ⭐ 33 | 🐛 0 | 📅 2017-05-22 - 8x8 pixel font reconstructed as TTF from the Protracker v2.3D/v2.3E assembly source.
 * [CGA-font-compare](https://github.com/viler-int10h/CGA-font-compare) ⭐ 8 | 🐛 0 | 🌐 Assembly | 📅 2022-11-18 - DOS tool to check if your CGA card uses the same ROM font as the original IBM CGA.
@@ -77,15 +77,15 @@ Curated list about digital typography.
 
 ## C
 
-* [stb\_truetype](https://github.com/nothings/stb/) ⭐ 35,121 | 🐛 20 | 🌐 C | 📅 2026-11-28 - Parse, decode, and rasterize characters for TrueType fonts. Single header file.
-* [sway](https://codeberg.org/dnkl/sway) - This is a fork of <https://github.com/swaywm/sway> ⭐ 17,569 | 🐛 1,472 | 🌐 C | 📅 2026-11-29 that replaces pango with <https://codeberg.org/dnkl/fcft> for font rendering.
+* [stb\_truetype](https://github.com/nothings/stb/) ⭐ 35,128 | 🐛 20 | 🌐 C | 📅 2026-11-28 - Parse, decode, and rasterize characters for TrueType fonts. Single header file.
+* [sway](https://codeberg.org/dnkl/sway) - This is a fork of <https://github.com/swaywm/sway> ⭐ 17,572 | 🐛 1,481 | 🌐 C | 📅 2026-11-29 that replaces pango with <https://codeberg.org/dnkl/fcft> for font rendering.
 * [freetype-gl](https://github.com/rougier/freetype-gl) ⭐ 1,746 | 🐛 76 | 🌐 C | 📅 2026-07-20 - OpenGL text using one vertex buffer, one texture and FreeType.
-* [Slug](https://github.com/EricLengyel/Slug) ⭐ 1,588 | 🐛 0 | 🌐 HLSL | 📅 2026-04-15 - Reference code for the Slug Algorithm.
+* [Slug](https://github.com/EricLengyel/Slug) ⭐ 1,585 | 🐛 0 | 🌐 HLSL | 📅 2026-04-15 - Reference code for the Slug Algorithm.
 * [AFDKO](https://github.com/adobe-type-tools/afdko) ⭐ 1,191 | 🐛 214 | 🌐 PostScript | 📅 2026-11-23 - Adobe Font Development Kit for OpenType. See [AFDKO Overview](https://adobe-type-tools.github.io/afdko/AFDKO-Overview.html).
 * [otfcc](https://github.com/caryll/otfcc) ⚠️ Archived - Parses & writes SFNT structures.
 * [picasso](https://github.com/onecoolx/picasso) ⭐ 381 | 🐛 0 | 🌐 C++ | 📅 2026-07-21 - High quality 2D vector graphic rendering library. It support path , matrix , gradient , pattern , image and truetype font.
 * [Raqm](https://github.com/HOST-Oman/libraqm) ⭐ 341 | 🐛 6 | 🌐 C | 📅 2026-07-23 - Library for complex text layout.
-* [slughorn](https://github.com/AlphaPixel/slughorn) ⭐ 328 | 🐛 2 | 🌐 C++ | 📅 2026-11-28 - Library for shoehorning the Slug text/graphics GPU rendering library into projects.
+* [slughorn](https://github.com/AlphaPixel/slughorn) ⭐ 330 | 🐛 2 | 🌐 C++ | 📅 2026-11-28 - Library for shoehorning the Slug text/graphics GPU rendering library into projects.
 * [ttf2mesh](https://github.com/fetisov/ttf2mesh) ⭐ 236 | 🐛 12 | 🌐 C++ | 📅 2024-06-26 - Standalone library for TrueType font tessellation. Allows to load ttf-file and convert its glyphs to 2D or 3D mesh objects without rasterization.
 * [SheenBidi](https://github.com/mta452/SheenBidi) ⭐ 230 | 🐛 4 | 🌐 C | 📅 2026-11-02 - World's most sophisticated implementation of latest unicode bidirectional algorithm.
 * [Sluggish](https://github.com/mightycow/Sluggish) ⭐ 206 | 🐛 0 | 🌐 C | 📅 2026-03-17 - Toy CPU and GPU implementations of the Slug rendering algorithm.
@@ -116,15 +116,15 @@ Curated list about digital typography.
 
 ## C++
 
-* [HarfBuzz](https://github.com/harfbuzz/harfbuzz) ⭐ 6,263 | 🐛 103 | 🌐 C++ | 📅 2026-11-29 - OpenType text shaping engine.
-* [msdfgen](https://github.com/Chlumsky/msdfgen) ⭐ 4,977 | 🐛 8 | 🌐 C++ | 📅 2026-11-11 - Generate multi-channel signed distance fields from font glyphs for scalable text rendering in real-time graphics.
-* [WOFF2](https://github.com/google/woff2) ⭐ 1,830 | 🐛 93 | 🌐 C++ | 📅 2026-10-28 - Reference implementation for WOFF2 font compression and decompression.
+* [HarfBuzz](https://github.com/harfbuzz/harfbuzz) ⭐ 6,267 | 🐛 87 | 🌐 C++ | 📅 2026-11-30 - OpenType text shaping engine.
+* [msdfgen](https://github.com/Chlumsky/msdfgen) ⭐ 4,978 | 🐛 8 | 🌐 C++ | 📅 2026-11-11 - Generate multi-channel signed distance fields from font glyphs for scalable text rendering in real-time graphics.
+* [WOFF2](https://github.com/google/woff2) ⭐ 1,831 | 🐛 93 | 🌐 C++ | 📅 2026-10-28 - Reference implementation for WOFF2 font compression and decompression.
 * [FontView](https://github.com/googlei18n/fontview) ⚠️ Archived - Demo app that displays fonts with a free/libre/open-source text rendering stack: FreeType, HarfBuzz and Raqm.
 * [font to svg](https://github.com/donbright/font_to_svg) ⭐ 271 | 🐛 2 | 🌐 C++ | 📅 2022-11-21 - Render characters from font files into an SVG path.
 * [Text rendering tests](https://github.com/unicode-org/text-rendering-tests) ⭐ 188 | 🐛 18 | 🌐 HTML | 📅 2026-08-24 - Test suite for text rendering.
 * [LCDF Typetools](https://github.com/kohler/lcdf-typetools) ⭐ 171 | 🐛 5 | 🌐 C++ | 📅 2025-05-08 - Utilities for manipulating OpenType, PostScript Type 1, and Multiple Master fonts.
 * [FTGLES](https://github.com/cdave1/ftgles) ⭐ 144 | 🐛 10 | 🌐 C++ | 📅 2018-02-28 - TrueType font rendering library for OpenGL ES on iOS devices (iPad and iPhone).
-* [ascii-art](https://github.com/codewithnick/ascii-art) ⭐ 97 | 🐛 24 | 🌐 C++ | 📅 2025-01-29 - A C++ library to make everyday alphabets look much better on the terminal , this project uses OOPS concepts to make unique fonts and display letters on command line.
+* [ascii-art](https://github.com/codewithnick/ascii-art) ⭐ 98 | 🐛 24 | 🌐 C++ | 📅 2025-01-29 - A C++ library to make everyday alphabets look much better on the terminal , this project uses OOPS concepts to make unique fonts and display letters on command line.
 * [stb-truetype-opengl-examples](https://github.com/0xc0dec/demos) ⭐ 48 | 🐛 0 | 🌐 C++ | 📅 2026-03-31 - Examples of TrueType font rendering in C++11 using stb\_truetype library and OpenGL 3+.
 * [trex](https://github.com/KyrietS/trex) ⭐ 40 | 🐛 3 | 🌐 C++ | 📅 2025-07-27 - Font rendering, atlas generation and text shaping library written in C++.
 * [artery-font-format](https://github.com/Chlumsky/artery-font-format) ⭐ 38 | 🐛 0 | 🌐 C++ | 📅 2024-06-30 - Artery Atlas Font format library.
@@ -142,28 +142,28 @@ Curated list about digital typography.
 ## C\#
 
 * [Typography](https://github.com/LayoutFarm/Typography) ⭐ 460 | 🐛 35 | 🌐 C# | 📅 2023-09-18 - C# Font Reader (TrueType / OpenType / OpenFont), Glyphs Layout and Rendering.
-* [SixLabors.Fonts](https://github.com/SixLabors/Fonts) ⭐ 354 | 🐛 1 | 🌐 C# | 📅 2026-11-27 - Font loading and drawing library.
+* [SixLabors.Fonts](https://github.com/SixLabors/Fonts) ⭐ 354 | 🐛 4 | 🌐 C# | 📅 2026-11-30 - Font loading and drawing library.
 * [SharpFont](https://github.com/MikePopoloski/SharpFont) ⚠️ Archived - Pure managed TTF / OTF reader and renderer.
 * [NRasterizer](https://github.com/vidstige/NRasterizer) ⭐ 41 | 🐛 7 | 🌐 C# | 📅 2018-02-14 - Simple and clean TrueType font renderer written purely in c#.
 
 ## Rust
 
 * [cosmic-text](https://github.com/pop-os/cosmic-text) ⭐ 2,200 | 🐛 136 | 🌐 Rust | 📅 2026-10-27 - Text shaping, font fallback, layout, and rendering in Rust.
-* [Fontations](https://github.com/googlefonts/fontations) ⭐ 858 | 🐛 268 | 🌐 Rust | 📅 2026-11-25 - Collection of Rust libraries for reading and writing font files.
+* [Fontations](https://github.com/googlefonts/fontations) ⭐ 859 | 🐛 275 | 🌐 Rust | 📅 2026-11-25 - Collection of Rust libraries for reading and writing font files.
 * [font-kit](https://github.com/servo/font-kit) ⭐ 844 | 🐛 60 | 🌐 Rust | 📅 2026-11-01 - A cross-platform font loading library.
 * [font-rs](https://github.com/google/font-rs) ⭐ 773 | 🐛 12 | 🌐 Rust | 📅 2020-09-05 - The fastest font renderer in the world.
 * [RustType](https://github.com/redox-os/rusttype) ⭐ 639 | 🐛 7 | 🌐 Rust | 📅 2024-02-07 - Pure Rust alternative to libraries like FreeType.
-* [HarfRust](https://github.com/harfbuzz/harfrust) ⭐ 335 | 🐛 12 | 🌐 Rust | 📅 2026-11-27 - Rust port of the HarfBuzz text shaping engine, using Fontations for font parsing.
+* [HarfRust](https://github.com/harfbuzz/harfrust) ⭐ 336 | 🐛 35 | 🌐 Rust | 📅 2026-11-29 - Rust port of the HarfBuzz text shaping engine, using Fontations for font parsing.
 * [fontc](https://github.com/googlefonts/fontc) ⭐ 196 | 🐛 168 | 🌐 Rust | 📅 2026-11-25 - Compile Glyphs, Designspace, and Fontra font sources into font binaries.
 * [Pathfinder](https://github.com/pcwalton/pathfinder) ⭐ 133 | 🐛 0 | 📅 2020-07-29 - Fast, practical GPU rasterizer for OpenType fonts.
 * [freetype-rs](https://github.com/PistonDevelopers/freetype-rs) ⭐ 97 | 🐛 26 | 🌐 Rust | 📅 2025-01-08 - Rust bindings for FreeType library.
-* [Font toolbox](https://github.com/bodoni/font) ⭐ 41 | 🐛 2 | 🌐 Rust | 📅 2026-11-16 - Rust library for building and parsing fonts.
+* [Font toolbox](https://github.com/bodoni/font) ⭐ 41 | 🐛 3 | 🌐 Rust | 📅 2026-11-29 - Rust library for building and parsing fonts.
 * [Parser for OpenType fonts](https://github.com/bodoni/opentype) ⭐ 41 | 🐛 2 | 🌐 Rust | 📅 2025-05-15
 * [freetype-sys](https://github.com/PistonDevelopers/freetype-sys) ⭐ 34 | 🐛 15 | 🌐 C | 📅 2025-12-14 - Low level bindings for the FreeType font library.
 * [MFEKstroke](https://github.com/MFEK/stroke) ⭐ 29 | 🐛 5 | 🌐 Rust | 📅 2023-10-02 - Utilities for stroking paths in UFO glyphs, written in Rust.
 * [truetype](https://github.com/PistonDevelopers/truetype) ⭐ 17 | 🐛 6 | 🌐 Rust | 📅 2016-01-27 - Library for reading fonts from the TrueType format.
-* [Parser for TrueType fonts](https://github.com/bodoni/truetype) ⭐ 13 | 🐛 0 | 🌐 Rust | 📅 2026-11-16
-* [Parser for PostScript fonts](https://github.com/bodoni/postscript) ⭐ 12 | 🐛 0 | 🌐 Rust | 📅 2025-05-15
+* [Parser for TrueType fonts](https://github.com/bodoni/truetype) ⭐ 13 | 🐛 0 | 🌐 Rust | 📅 2026-11-30
+* [Parser for PostScript fonts](https://github.com/bodoni/postscript) ⭐ 12 | 🐛 1 | 🌐 Rust | 📅 2026-11-30
 * [glifparser](https://github.com/MFEK/glifparser.rlib) ⭐ 8 | 🐛 8 | 🌐 Rust | 📅 2024-03-20 - Parser and writer for UFO `.glif` files.
 * [glifrenderer](https://github.com/MFEK/glifrenderer.rlib) ⭐ 1 | 🐛 2 | 🌐 Rust | 📅 2024-03-26 - Skia renderer for MFEK glyphs, used by MFEKglif and MFEKufo.
 * [font-generator](https://codeberg.org/dullbananas/font-generator) - A genetic algorithm for fonts.
@@ -175,20 +175,20 @@ Curated list about digital typography.
 
 ## JavaScript
 
-* [Satori](https://github.com/vercel/satori) ⭐ 14,227 | 🐛 174 | 🌐 TypeScript | 📅 2026-11-25 - Render HTML and CSS layouts, including text and custom fonts, into SVG.
+* [Satori](https://github.com/vercel/satori) ⭐ 14,230 | 🐛 175 | 🌐 TypeScript | 📅 2026-11-30 - Render HTML and CSS layouts, including text and custom fonts, into SVG.
 * [Web Font Loader](https://github.com/typekit/webfontloader) ⭐ 9,243 | 🐛 107 | 🌐 JavaScript | 📅 2024-01-04 - Gives you added control when using linked fonts via @font-face.
-* [Fontello](https://github.com/fontello/fontello) ⭐ 7,077 | 🐛 70 | 🌐 JavaScript | 📅 2022-12-31 - This tool lets you combine icon webfonts for your own project.
-* [Fontsource](https://github.com/fontsource/fontsource) ⭐ 6,310 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-28 - Self-host open-source fonts through npm packages.
+* [Fontello](https://github.com/fontello/fontello) ⭐ 7,076 | 🐛 70 | 🌐 JavaScript | 📅 2022-12-31 - This tool lets you combine icon webfonts for your own project.
+* [Fontsource](https://github.com/fontsource/fontsource) ⭐ 6,310 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-28 - Self-host open-source fonts through npm packages.
 * [fontmin](https://github.com/ecomfe/fontmin) ⭐ 6,220 | 🐛 64 | 🌐 JavaScript | 📅 2025-08-13 - Minify font seamlessly.
 * [font-spider](https://github.com/aui/font-spider) ⭐ 5,137 | 🐛 81 | 🌐 JavaScript | 📅 2022-12-30 - Smart webfont compression and format conversion tool.
 * [OpenType.js](https://github.com/nodebox/opentype.js) ⭐ 5,053 | 🐛 212 | 🌐 JavaScript | 📅 2026-08-08 - Read and write OpenType fonts.
 * [Font Face Observer](https://github.com/bramstein/fontfaceobserver) ⭐ 4,326 | 🐛 10 | 🌐 JavaScript | 📅 2025-02-18 - Font load events, simple, small and efficient [fontfaceobserver.com](https://fontfaceobserver.com).
 * [Typeset.js](https://github.com/davidmerfield/Typeset) ⭐ 2,678 | 🐛 20 | 🌐 JavaScript | 📅 2026-11-14 - HTML pre-processor for web typography (hanging punctuation, soft hyphen insertion, optical margin outdents, small-caps conversion and punctuation substitution).
-* [GitHub Font Preview](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-font-preview) ⭐ 2,046 | 🐛 52 | 🌐 JavaScript | 📅 2024-07-07 - Adds a preview for fonts & glyphs on GitHub with OpenType.js.
-* [Troika Three Text](https://github.com/protectwise/troika/tree/main/packages/troika-three-text) ⭐ 1,999 | 🐛 92 | 🌐 JavaScript | 📅 2026-11-28 - Render text in Three.js with signed distance fields, kerning, ligatures, bidirectional layout, and font fallback.
+* [GitHub Font Preview](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-font-preview) ⭐ 2,047 | 🐛 52 | 🌐 JavaScript | 📅 2024-07-07 - Adds a preview for fonts & glyphs on GitHub with OpenType.js.
+* [Troika Three Text](https://github.com/protectwise/troika/tree/main/packages/troika-three-text) ⭐ 2,000 | 🐛 92 | 🌐 JavaScript | 📅 2026-11-28 - Render text in Three.js with signed distance fields, kerning, ligatures, bidirectional layout, and font fallback.
 * [Capsize](https://github.com/seek-oss/capsize) ⭐ 1,736 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-17 - Size and align text in CSS using font metrics, trimming space above capital letters and below the baseline.
 * [Punycode.js](https://github.com/bestiejs/punycode.js) ⭐ 1,694 | 🐛 47 | 🌐 JavaScript | 📅 2024-04-18 - Robust Punycode converter that fully complies to RFC 3492 and RFC 5891.
-* [fontkit](https://github.com/foliojs/fontkit) ⭐ 1,690 | 🐛 120 | 🌐 JavaScript | 📅 2026-11-28 - Advanced font engine for Node and the browser.
+* [fontkit](https://github.com/foliojs/fontkit) ⭐ 1,690 | 🐛 119 | 🌐 JavaScript | 📅 2026-11-30 - Advanced font engine for Node and the browser.
 * [subfont](https://github.com/Munter/subfont) ⭐ 1,637 | 🐛 16 | 🌐 JavaScript | 📅 2026-09-20 - Command line tool to inject Google font subsets used glyphs into your page.
 * [node-emoji](https://github.com/omnidan/node-emoji) ⭐ 1,344 | 🐛 19 | 🌐 TypeScript | 📅 2025-02-07 - 😏 simple emoji support for Node.js projects.
 * [glyphhanger](https://github.com/filamentgroup/glyphhanger) ⚠️ Archived - Your web font utility belt. It shows what unicode-ranges are used on a web site (optionally for a font-family or for each font-family). It can also subset web fonts.
@@ -206,7 +206,7 @@ Curated list about digital typography.
 * [ttf2woff](https://github.com/fontello/ttf2woff) ⭐ 356 | 🐛 1 | 🌐 JavaScript | 📅 2022-11-23 - Convert TTF to WOFF, for Node.js.
 * [ttf2woff2](https://github.com/nfroidure/ttf2woff2/) ⭐ 345 | 🐛 22 | 🌐 C | 📅 2026-05-18 - Convert TTF files to WOFF2.
 * [fontblast](https://github.com/eugene1g/font-blast) ⭐ 338 | 🐛 5 | 🌐 JavaScript | 📅 2019-05-07 - Give me an icon-font, and I'll create individual SVG/PNG files for all icons in it.
-* [webfont](https://github.com/itgalaxy/webfont) ⭐ 310 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-23 - Awesome generator of webfont, WOFF2, WOFF, EOT, TTF and SVG.
+* [webfont](https://github.com/itgalaxy/webfont) ⭐ 310 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-30 - Awesome generator of webfont, WOFF2, WOFF, EOT, TTF and SVG.
 * [harfbuzzjs](https://github.com/harfbuzz/harfbuzzjs) ⭐ 298 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-21 - HarfBuzz text shaping for browser and Node.js projects through WebAssembly.
 * [node-unicode-data](https://github.com/mathiasbynens/node-unicode-data) ⭐ 153 | 🐛 13 | 🌐 JavaScript | 📅 2026-10-25 - JavaScript-compatible Unicode data generator.
 * [variableFont.js](https://github.com/Monotype/variableFont.js) ⭐ 142 | 🐛 2 | 🌐 JavaScript | 📅 2021-05-18 - Handles variable fonts through OpenType.js.
@@ -250,16 +250,16 @@ Curated list about digital typography.
 
 ## Python
 
-* [fontTools](https://github.com/fonttools/fonttools) ⭐ 5,341 | 🐛 419 | 🌐 Python | 📅 2026-11-28 - Python library for inspecting and manipulating fonts, including TTX table conversion, subsetting, and variable-font tooling.
+* [fontTools](https://github.com/fonttools/fonttools) ⭐ 5,341 | 🐛 422 | 🌐 Python | 📅 2026-11-29 - Python library for inspecting and manipulating fonts, including TTX table conversion, subsetting, and variable-font tooling.
 * [fontmake](https://github.com/googlei18n/fontmake) ⭐ 901 | 🐛 269 | 🌐 Python | 📅 2026-10-09 - Compile fonts from sources (UFO, Glyphs) to binary (OpenType, TrueType).
-* [Font Bakery](https://github.com/googlefonts/fontbakery) ⭐ 713 | 🐛 305 | 🌐 Python | 📅 2025-11-04 - Tools to prepare font families for inclusion in [github.com/google/fonts](https://github.com/google/fonts) ⭐ 20,825 | 🐛 1,529 | 🌐 HTML | 📅 2026-11-29.
+* [Font Bakery](https://github.com/googlefonts/fontbakery) ⭐ 713 | 🐛 305 | 🌐 Python | 📅 2025-11-04 - Tools to prepare font families for inclusion in [github.com/google/fonts](https://github.com/google/fonts) ⭐ 20,825 | 🐛 1,531 | 🌐 HTML | 📅 2026-11-30.
 * [pyftfeatfreeze](https://github.com/twardoch/fonttools-opentype-feature-freezer) ⭐ 489 | 🐛 20 | 🌐 Python | 📅 2026-11-17 - With pyftfeatfreeze, you can “freeze” some OpenType features into a font.
 * [monospacifier.py](https://github.com/cpitclaudel/monospacifier) ⭐ 434 | 🐛 10 | 🌐 Python | 📅 2024-01-30 - Convert variable-pitch fonts to monospace (useful for unicode and indentation-friendly programming).
 * [nanoemoji](https://github.com/googlefonts/nanoemoji) ⭐ 331 | 🐛 63 | 🌐 Python | 📅 2026-11-10 - Build color fonts from SVG artwork, including COLRv1 fonts.
 * [Noto Tools](https://github.com/googlei18n/nototools) ⭐ 305 | 🐛 100 | 🌐 Python | 📅 2026-11-03 - Noto fonts support tools and scripts.
-* [gftools](https://github.com/googlefonts/gftools) ⭐ 287 | 🐛 153 | 🌐 Python | 📅 2026-11-27 - Build, modify, and package fonts for Google Fonts.
+* [gftools](https://github.com/googlefonts/gftools) ⭐ 288 | 🐛 153 | 🌐 Python | 📅 2026-11-27 - Build, modify, and package fonts for Google Fonts.
 * [OpenType-SVG Tools](https://github.com/adobe-type-tools/opentype-svg) ⭐ 233 | 🐛 1 | 🌐 Python | 📅 2024-05-14 - Tools and sample files for making OpenType-SVG fonts.
-* [Hyperglot](https://github.com/rosettatype/hyperglot) ⭐ 209 | 🐛 45 | 🌐 Python | 📅 2026-10-26 - Check fonts for language coverage and selected shaping behaviors. Browse the [orthography database](https://hyperglot.rosettatype.com/database) or consult the [database guide](https://github.com/rosettatype/hyperglot/blob/master/README_database.md) ⭐ 209 | 🐛 45 | 🌐 Python | 📅 2026-10-26 for character sets, combining marks, and data sources.
+* [Hyperglot](https://github.com/rosettatype/hyperglot) ⭐ 210 | 🐛 45 | 🌐 Python | 📅 2026-10-26 - Check fonts for language coverage and selected shaping behaviors. Browse the [orthography database](https://hyperglot.rosettatype.com/database) or consult the [database guide](https://github.com/rosettatype/hyperglot/blob/master/README_database.md) ⭐ 210 | 🐛 45 | 🌐 Python | 📅 2026-10-26 for character sets, combining marks, and data sources.
 * [Icon Font to PNG](https://github.com/Pythonity/icon-font-to-png) ⭐ 208 | 🐛 8 | 🌐 Python | 📅 2021-04-28 - Python script (and library) for exporting icons from icon fonts (e.g. Font Awesome, Octicons) as PNG images.
 * [glyphsLib](https://github.com/googlefonts/glyphsLib) ⭐ 207 | 🐛 205 | 🌐 Python | 📅 2026-11-23 - Convert Glyphs source files to UFOs and back.
 * [font-line](https://github.com/source-foundry/font-line) ⭐ 205 | 🐛 5 | 🌐 Python | 📅 2023-05-11 - OpenType vertical metrics reporting and font line spacing adjustment tool.
@@ -268,13 +268,13 @@ Curated list about digital typography.
 * [Flat](https://github.com/xxyxyz/flat) ⭐ 131 | 🐛 0 | 🌐 Python | 📅 2024-08-15 - Library for creating and manipulating digital forms of fine arts.
 * [Google Fonts Glyphset Definitions](https://github.com/googlefonts/glyphsets) ⭐ 120 | 🐛 51 | 🌐 Python | 📅 2026-10-15 - Use curated character and glyph inventories for font authoring, with starter files and custom filters for Glyphs.
 * [uharfbuzz](https://github.com/harfbuzz/uharfbuzz) ⭐ 117 | 🐛 10 | 🌐 Cython | 📅 2026-11-21 - Python bindings for HarfBuzz to shape text and inspect glyph indices and positions.
-* [FoundryTools-CLI](https://github.com/ftCLI/FoundryTools-CLI) ⭐ 115 | 🐛 0 | 🌐 Python | 📅 2026-11-24 - Inspect, convert, and modify font binaries and metadata from the command line.
+* [FoundryTools-CLI](https://github.com/ftCLI/FoundryTools-CLI) ⭐ 115 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Inspect, convert, and modify font binaries and metadata from the command line.
 * [RoboFab](https://github.com/robotools/robofab) ⚠️ Archived - Library with objects that deal with data usually associated with fonts and type design. Archived; no longer maintained.
 * [pyfontaine](https://github.com/davelab6/pyfontaine) ⭐ 105 | 🐛 31 | 🌐 Python | 📅 2026-04-21 - Python tool to check font files for language/character set support.
 * [scfbuild](https://github.com/eosrei/scfbuild/) ⭐ 83 | 🐛 10 | 🌐 Python | 📅 2025-09-04 - Create OpenType-SVG color fonts from a set of SVG source files.
+* [glyphNameFormatter](https://github.com/LettError/glyphNameFormatter) ⭐ 82 | 🐛 15 | 🌐 Python | 📅 2026-08-03 - Generate list of glyphnames from unicode names.
 * [Huerta Tipográfica Letterspacer](https://github.com/huertatipografica/HTLetterspacer) ⭐ 82 | 🐛 1 | 🌐 Python | 📅 2026-11-06 - HT Letterspacer is a tool for spacing fonts.
 * [fontFeatures](https://github.com/simoncozens/fontFeatures) ⭐ 82 | 🐛 20 | 🌐 Python | 📅 2026-11-20 - Inspect and manipulate OpenType font features programmatically.
-* [glyphNameFormatter](https://github.com/LettError/glyphNameFormatter) ⭐ 81 | 🐛 15 | 🌐 Python | 📅 2026-08-03 - Generate list of glyphnames from unicode names.
 * [Kernagic](https://github.com/hodefoting/kernagic) ⭐ 77 | 🐛 7 | 🌐 C | 📅 2019-03-27 - Semi-automatic font spacing tool.
 * [kern-dump](https://github.com/adobe-type-tools/kern-dump) ⭐ 71 | 🐛 2 | 🌐 Python | 📅 2024-05-03 - Scripts for working with and analyzing kerning information (ATypI 2013).
 * [Diffenator 2](https://github.com/googlefonts/diffenator2) ⭐ 71 | 🐛 57 | 🌐 Python | 📅 2026-11-06 - Compare static and variable TrueType font families visually and structurally, and generate proofing documents.
@@ -284,8 +284,8 @@ Curated list about digital typography.
 * [FontReport](https://github.com/googlei18n/fontreport) ⚠️ Archived - Tool to create PDF files containing glyph images and information about a font.
 * [skia-pathops](https://github.com/fonttools/skia-pathops) ⭐ 62 | 🐛 15 | 🌐 Cython | 📅 2026-02-16 - Python bindings for Skia's Path Ops library for Boolean operations on paths.
 * [color-emoji](https://github.com/behdad/color-emoji) ⭐ 61 | 🐛 1 | 🌐 Python | 📅 2015-12-01 - Tool to build color fonts using Google color-font format (CBDT/CBLC).
+* [shaperglot](https://github.com/googlefonts/shaperglot) ⭐ 59 | 🐛 36 | 🌐 Rust | 📅 2026-11-17 - Test font files for language support.
 * [babelfont](https://github.com/simoncozens/babelfont) ⭐ 59 | 🐛 14 | 🌐 Python | 📅 2026-11-26 - Access and manipulate font formats through a common interface.
-* [shaperglot](https://github.com/googlefonts/shaperglot) ⭐ 58 | 🐛 36 | 🌐 Rust | 📅 2026-11-17 - Test font files for language support.
 * [bdfparser](https://github.com/tomchen/bdfparser) ⭐ 49 | 🐛 4 | 🌐 Python | 📅 2026-10-12 - BDF (Glyph Bitmap Distribution) format bitmap font file parser library in Python.
 * [woffTools](https://github.com/typesupply/woffTools) ⚠️ Archived - Library for working with WOFF files.
 * [BlackRenderer](https://github.com/fontra/black-renderer) ⭐ 47 | 🐛 7 | 🌐 Python | 📅 2026-05-27 - Render OpenType COLR and COLRv1 color fonts, including variable color data, using multiple graphics backends.
@@ -308,7 +308,7 @@ Curated list about digital typography.
 ## Ruby
 
 * [emoji-extractor](https://github.com/tmm1/emoji-extractor) ⭐ 557 | 🐛 10 | 🌐 Ruby | 📅 2023-01-26 - Extracts high-resolution emoji pngs from Apple Color Emoji.ttf.
-* [Fontist](https://github.com/fontist/fontist) ⭐ 48 | 🐛 24 | 🌐 Ruby | 📅 2026-11-26 - Find, download and install fonts on Windows, Linux and macOS.
+* [Fontist](https://github.com/fontist/fontist) ⭐ 48 | 🐛 25 | 🌐 Ruby | 📅 2026-11-30 - Find, download and install fonts on Windows, Linux and macOS.
 * [font](https://github.com/alyssais/font) ⚠️ Archived - Command-line font manager.
 * [Fontisan](https://github.com/fontist/fontisan) ⭐ 4 | 🐛 9 | 🌐 Ruby | 📅 2026-11-26 - Ruby library and command-line tools for analyzing font metadata, tables and glyphs.
 
@@ -320,7 +320,7 @@ Curated list about digital typography.
 
 ## PHP
 
-* [PHP Font Lib](https://github.com/PhenX/php-font-lib) ⭐ 1,797 | 🐛 24 | 🌐 PHP | 📅 2026-01-20 - Library to read, parse, export and make subsets of different types of font files.
+* [PHP Font Lib](https://github.com/PhenX/php-font-lib) ⭐ 1,796 | 🐛 24 | 🌐 PHP | 📅 2026-01-20 - Library to read, parse, export and make subsets of different types of font files.
 * [JoliTypo](https://github.com/jolicode/JoliTypo) ⭐ 353 | 🐛 0 | 🌐 PHP | 📅 2026-11-26 - Microtypography fixer for the web.
 * [PHP SmartyPants](https://github.com/michelf/php-smartypants) ⭐ 113 | 🐛 6 | 🌐 PHP | 📅 2021-08-14 - SmartyPants is a free web typography prettifyier tool for web writers. It easily translates plain ASCII punctuation characters into "smart" typographic punctuation HTML entities.
 
@@ -363,7 +363,7 @@ Curated list about digital typography.
 
 ### Free
 
-* [FontForge](https://github.com/fontforge/fontforge) ⭐ 8,110 | 🐛 1,015 | 🌐 C | 📅 2026-11-27 - Free (libre) font editor for Windows, macOS and GNU+Linux.
+* [FontForge](https://github.com/fontforge/fontforge) ⭐ 8,110 | 🐛 1,014 | 🌐 C | 📅 2026-11-27 - Free (libre) font editor for Windows, macOS and GNU+Linux.
 * [fonteditor](https://github.com/ecomfe/fonteditor) ⭐ 1,497 | 🐛 2 | 🌐 JavaScript | 📅 2025-07-15 - Web-based TTF font editor.
 * [Fontra](https://github.com/fontra/fontra) ⭐ 867 | 🐛 206 | 🌐 JavaScript | 📅 2026-11-27 - Open-source browser-based font editor.
 * [Runebender](https://github.com/linebender/runebender) ⭐ 802 | 🐛 46 | 🌐 Rust | 📅 2023-06-06 - Experimental font editor written in Rust. Early-stage software, not yet suitable for production use.
@@ -386,9 +386,9 @@ Curated list about digital typography.
 
 ## Font Validator
 
-* [OpenType Sanitiser](https://github.com/khaledhosny/ots) ⭐ 313 | 🐛 27 | 🌐 C++ | 📅 2026-11-18 - The OpenType Sanitiser (OTS) parses and serialises OpenType files (OTF, TTF) and WOFF and WOFF2 font files, validating them and sanitising them as it goes.
+* [OpenType Sanitiser](https://github.com/khaledhosny/ots) ⭐ 313 | 🐛 28 | 🌐 C++ | 📅 2026-11-18 - The OpenType Sanitiser (OTS) parses and serialises OpenType files (OTF, TTF) and WOFF and WOFF2 font files, validating them and sanitising them as it goes.
 * [Font Validator](https://github.com/HinTak/Font-Validator) ⚠️ Archived - Tool for testing fonts prior to release. See [Install post for Mac](http://typedrawers.com/discussion/comment/16090/#Comment_16090).
-* [Fontspector](https://github.com/fonttools/fontspector) ⭐ 123 | 🐛 157 | 🌐 Rust | 📅 2026-11-28 - Command-line font quality assurance tool written in Rust, a successor to Font Bakery.
+* [Fontspector](https://github.com/fonttools/fontspector) ⭐ 123 | 🐛 154 | 🌐 Rust | 📅 2026-11-30 - Command-line font quality assurance tool written in Rust, a successor to Font Bakery.
 
 ## Font Testing Websites
 
@@ -403,7 +403,7 @@ Curated list about digital typography.
 
 ## Miscellaneous
 
-* [Twitter Emoji (Twemoji)](https://github.com/twitter/twemoji) ⭐ 17,827 | 🐛 144 | 🌐 HTML | 📅 2026-07-07 - The Twemoji library offers support for +2k emojis, including skin tone and gender modifiers.
+* [Twitter Emoji (Twemoji)](https://github.com/twitter/twemoji) ⭐ 17,830 | 🐛 144 | 🌐 HTML | 📅 2026-07-07 - The Twemoji library offers support for +2k emojis, including skin tone and gender modifiers.
 * [EmojiOne](https://github.com/emojione/emojione) ⚠️ Archived - EmojiOne™ is the open emoji standard.
 * [Font-Awesome-SVG-PNG](https://github.com/encharm/Font-Awesome-SVG-PNG) ⭐ 3,230 | 🐛 20 | 🌐 JavaScript | 📅 2024-08-21 - Font Awesome split to individual SVG and PNG files of different sizes along with Node.js based generator.
 * [Emoj](https://github.com/sindresorhus/emoj) ⭐ 2,426 | 🐛 1 | 🌐 TypeScript | 📅 2026-02-13 - Find relevant emoji from text on the command-line 😮 ✨ 🙌 🐴 💥 🙈.
@@ -457,13 +457,13 @@ Curated list about digital typography.
 
 ## Fonts
 
-* [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) ⭐ 65,342 | 🐛 36 | 🌐 CSS | 📅 2026-10-17 - Collection of icon-patched programming fonts and tools for patching fonts.
-* [Iosevka](https://github.com/be5invis/Iosevka) ⭐ 23,425 | 🐛 96 | 🌐 JavaScript | 📅 2026-11-29 - Slender typeface for code, from code.
-* [Inter](https://github.com/rsms/inter) ⭐ 20,131 | 🐛 150 | 🌐 Python | 📅 2024-11-19 - Variable font family designed for readability on computer screens.
-* [Source Han Sans](https://github.com/adobe-fonts/source-han-sans) ⭐ 17,523 | 🐛 165 | 🌐 Python | 📅 2025-06-25 - Set of OpenType/CFF Pan-CJK fonts.
-* [Source Han Serif](https://github.com/adobe-fonts/source-han-serif) ⭐ 9,861 | 🐛 74 | 🌐 Shell | 📅 2024-07-30 - Set of OpenType/CFF Pan-CJK fonts.
-* [Hasklig](https://github.com/i-tu/Hasklig) ⭐ 5,712 | 🐛 44 | 🌐 Python | 📅 2022-02-19 - Code font with monospaced ligatures.
-* [Noto Emoji](https://github.com/googlei18n/noto-emoji) ⭐ 5,168 | 🐛 121 | 🌐 Python | 📅 2026-10-26 - Color and Black-and-White Noto emoji fonts, and tools for working with them.
+* [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) ⭐ 65,346 | 🐛 36 | 🌐 CSS | 📅 2026-10-17 - Collection of icon-patched programming fonts and tools for patching fonts.
+* [Iosevka](https://github.com/be5invis/Iosevka) ⭐ 23,433 | 🐛 97 | 🌐 JavaScript | 📅 2026-11-29 - Slender typeface for code, from code.
+* [Inter](https://github.com/rsms/inter) ⭐ 20,132 | 🐛 150 | 🌐 Python | 📅 2024-11-19 - Variable font family designed for readability on computer screens.
+* [Source Han Sans](https://github.com/adobe-fonts/source-han-sans) ⭐ 17,530 | 🐛 165 | 🌐 Python | 📅 2025-06-25 - Set of OpenType/CFF Pan-CJK fonts.
+* [Source Han Serif](https://github.com/adobe-fonts/source-han-serif) ⭐ 9,862 | 🐛 74 | 🌐 Shell | 📅 2024-07-30 - Set of OpenType/CFF Pan-CJK fonts.
+* [Hasklig](https://github.com/i-tu/Hasklig) ⭐ 5,711 | 🐛 44 | 🌐 Python | 📅 2022-02-19 - Code font with monospaced ligatures.
+* [Noto Emoji](https://github.com/googlei18n/noto-emoji) ⭐ 5,169 | 🐛 121 | 🌐 Python | 📅 2026-10-26 - Color and Black-and-White Noto emoji fonts, and tools for working with them.
 * [Noto Fonts](https://github.com/googlei18n/noto-fonts) ⚠️ Archived - Noto’s goal is to provide a beautiful reading experience for all languages.
 * [Overpass](https://github.com/RedHatBrand/Overpass) ⭐ 2,106 | 🐛 46 | 🌐 Makefile | 📅 2023-07-20 - Open source font family inspired by Highway Gothic.
 * [Twitter Color Emoji Font](https://github.com/eosrei/twemoji-color-font) ⭐ 1,945 | 🐛 43 | 🌐 Makefile | 📅 2026-06-25 - Color emoji OpenType-SVG font using Twitter Unicode 9.0 emoji with diversity and country flags.
@@ -471,7 +471,7 @@ Curated list about digital typography.
 * [FiraSystemFontReplacement](https://github.com/jenskutilek/FiraSystemFontReplacement) ⚠️ Archived - Modified version of the Fira Sans fonts to replace the default system font on macOS 10.10 and 10.11.
 * [Raleway](https://github.com/theleagueof/raleway) ⭐ 630 | 🐛 11 | 📅 2021-07-27 - Elegant sans-serif, designed in a single thin weight.
 * [wavefont](https://github.com/audio-lab/wavefont) ⭐ 477 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-15 - Typeface for rendering data: waveforms, spectrums, diagrams, bars etc.
-* [EmojiOne COLR/CPAL](https://github.com/mozilla/twemoji-colr) ⭐ 409 | 🐛 15 | 🌐 JavaScript | 📅 2024-03-28 - EmojiOne font in COLR/CPAL layered format.
+* [EmojiOne COLR/CPAL](https://github.com/mozilla/twemoji-colr) ⭐ 408 | 🐛 15 | 🌐 JavaScript | 📅 2024-03-28 - EmojiOne font in COLR/CPAL layered format.
 * [Bungee](https://github.com/djrrb/Bungee/) ⭐ 383 | 🐛 10 | 🌐 Python | 📅 2026-11-13 - Chromatic signage typeface for vertical and horizontal setting.
 * [Crimson Pro](https://github.com/Fonthausen/CrimsonPro) ⭐ 350 | 🐛 0 | 🌐 Shell | 📅 2026-10-08 - The Crimson Text typeface.
 * [Firefox OS Emojis](https://github.com/mozilla/fxemoji) ⭐ 335 | 🐛 8 | 🌐 Python | 📅 2024-03-10 - Emoji set from Mozilla available as SVGs and TTF font.
@@ -502,7 +502,7 @@ Curated list about digital typography.
 * [Open Emoji](https://twitter.com/OpenEmoji) - Will provide open and free access to visual communications technology, namely emoji, for the entire universe.
 * [oldschool-pc-fonts](https://int10h.org/oldschool-pc-fonts) - The world's biggest collection of classic text mode fonts, system fonts and BIOS fonts from DOS-era IBM PCs and compatibles - preserving raster typography from pre-GUI times.
 
-For more, check [awesome-fonts](https://github.com/brabadu/awesome-fonts) ⭐ 2,115 | 🐛 1 | 📅 2026-11-29!
+For more, check [awesome-fonts](https://github.com/brabadu/awesome-fonts) ⭐ 2,117 | 🐛 1 | 📅 2026-11-29!
 
 ## TrueType
 
@@ -526,4 +526,4 @@ Read the [contribution guidelines](CONTRIBUTING.md) before opening a pull reques
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
