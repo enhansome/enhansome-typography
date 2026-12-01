@@ -367,11 +367,11 @@
             "id": 20159867,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T19:39:37Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-01T05:08:17Z",
+            "open_issues": 22,
             "owner": "nothings",
             "repo": "stb",
-            "stars": 35128,
+            "stars": 35133,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -388,11 +388,11 @@
             "id": 40217904,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:40:54Z",
-            "open_issues": 1481,
+            "last_commit": "2026-12-01T18:30:14Z",
+            "open_issues": 1483,
             "owner": "swaywm",
             "repo": "sway",
-            "stars": 17572,
+            "stars": 17578,
             "topics": [
               "compositor",
               "wayland"
@@ -416,7 +416,7 @@
             "open_issues": 76,
             "owner": "rougier",
             "repo": "freetype-gl",
-            "stars": 1746,
+            "stars": 1747,
             "topics": [
               "c",
               "font",
@@ -442,7 +442,7 @@
             "open_issues": 0,
             "owner": "EricLengyel",
             "repo": "Slug",
-            "stars": 1585,
+            "stars": 1586,
             "topics": [
               "font-rendering",
               "vector-graphics"
@@ -466,7 +466,7 @@
             "open_issues": 214,
             "owner": "adobe-type-tools",
             "repo": "afdko",
-            "stars": 1191,
+            "stars": 1192,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -575,7 +575,7 @@
             "id": 1204143287,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T04:28:02Z",
+            "last_commit": "2026-12-01T01:34:50Z",
             "open_issues": 2,
             "owner": "AlphaPixel",
             "repo": "slughorn",
@@ -673,7 +673,7 @@
             "open_issues": 0,
             "owner": "mightycow",
             "repo": "Sluggish",
-            "stars": 206,
+            "stars": 207,
             "topics": [
               "font",
               "font-rendering",
@@ -838,11 +838,11 @@
             "id": 1212727734,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-11-29T06:33:30Z",
+            "last_commit": "2026-12-01T01:40:11Z",
             "open_issues": 1,
             "owner": "AlphaPixel",
             "repo": "osgSlug",
-            "stars": 17,
+            "stars": 18,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -949,11 +949,11 @@
             "id": 5050525,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T11:32:36Z",
-            "open_issues": 87,
+            "last_commit": "2026-12-01T19:18:15Z",
+            "open_issues": 88,
             "owner": "harfbuzz",
             "repo": "harfbuzz",
-            "stars": 6267,
+            "stars": 6271,
             "topics": [
               "aat",
               "c",
@@ -986,7 +986,7 @@
             "open_issues": 8,
             "owner": "Chlumsky",
             "repo": "msdfgen",
-            "stars": 4978,
+            "stars": 4979,
             "topics": []
           },
           "first_seen": "2026-10-09T11:22:09.234Z"
@@ -1003,11 +1003,11 @@
             "id": 24993103,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-10-28T16:15:48Z",
-            "open_issues": 93,
+            "last_commit": "2026-12-01T00:31:37Z",
+            "open_issues": 91,
             "owner": "google",
             "repo": "woff2",
-            "stars": 1831,
+            "stars": 1832,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -1359,7 +1359,7 @@
             "id": 80911587,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T03:34:12Z",
+            "last_commit": "2026-12-01T06:27:25Z",
             "open_issues": 4,
             "owner": "SixLabors",
             "repo": "Fonts",
@@ -1437,7 +1437,7 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-10-27T14:19:26Z",
-            "open_issues": 136,
+            "open_issues": 141,
             "owner": "pop-os",
             "repo": "cosmic-text",
             "stars": 2200,
@@ -1457,8 +1457,8 @@
             "id": 455581993,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T22:08:08Z",
-            "open_issues": 275,
+            "last_commit": "2026-12-01T22:19:08Z",
+            "open_issues": 272,
             "owner": "googlefonts",
             "repo": "fontations",
             "stars": 859,
@@ -1546,11 +1546,11 @@
             "id": 829031665,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T20:13:48Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-01T04:44:16Z",
+            "open_issues": 32,
             "owner": "harfbuzz",
             "repo": "harfrust",
-            "stars": 336,
+            "stars": 337,
             "topics": []
           },
           "first_seen": "2026-10-21T09:24:29.392Z"
@@ -1567,8 +1567,8 @@
             "id": 564099683,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T10:42:53Z",
-            "open_issues": 168,
+            "last_commit": "2026-12-01T02:46:19Z",
+            "open_issues": 169,
             "owner": "googlefonts",
             "repo": "fontc",
             "stars": 196,
@@ -1630,8 +1630,8 @@
             "id": 40658112,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T17:34:36Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T19:27:27Z",
+            "open_issues": 2,
             "owner": "bodoni",
             "repo": "font",
             "stars": 41,
@@ -1657,7 +1657,7 @@
             "id": 22879790,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2025-05-15T09:50:58Z",
+            "last_commit": "2026-12-01T19:17:00Z",
             "open_issues": 2,
             "owner": "bodoni",
             "repo": "opentype",
@@ -1754,7 +1754,7 @@
             "id": 40772418,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T14:31:39Z",
+            "last_commit": "2026-12-01T19:25:18Z",
             "open_issues": 0,
             "owner": "bodoni",
             "repo": "truetype",
@@ -1781,8 +1781,8 @@
             "id": 40659333,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T14:32:36Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T19:13:01Z",
+            "open_issues": 0,
             "owner": "bodoni",
             "repo": "postscript",
             "stars": 12,
@@ -1856,11 +1856,11 @@
             "id": 452769633,
             "language": "TypeScript",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-30T11:58:17Z",
-            "open_issues": 175,
+            "last_commit": "2026-12-01T12:19:39Z",
+            "open_issues": 173,
             "owner": "vercel",
             "repo": "satori",
-            "stars": 14230,
+            "stars": 14233,
             "topics": [
               "css",
               "image",
@@ -1930,10 +1930,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-28T07:43:34Z",
-            "open_issues": 34,
+            "open_issues": 37,
             "owner": "fontsource",
             "repo": "fontsource",
-            "stars": 6310,
+            "stars": 6311,
             "topics": [
               "css",
               "font",
@@ -1967,7 +1967,7 @@
             "open_issues": 64,
             "owner": "ecomfe",
             "repo": "fontmin",
-            "stars": 6220,
+            "stars": 6219,
             "topics": [
               "font",
               "fontmin",
@@ -2024,7 +2024,7 @@
             "open_issues": 212,
             "owner": "opentypejs",
             "repo": "opentype.js",
-            "stars": 5053,
+            "stars": 5057,
             "topics": [
               "font",
               "glyphs",
@@ -2045,14 +2045,14 @@
           "description": "Font load events, simple, small and efficient fontfaceobserver.com.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "Webfont loading. Simple, small, and efficient.",
             "homepage": "https://fontfaceobserver.com",
             "id": 27209132,
             "language": "JavaScript",
             "license": "BSD-2-Clause",
-            "last_commit": "2025-02-18T06:37:15Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-01T20:56:05Z",
+            "open_issues": 0,
             "owner": "bramstein",
             "repo": "fontfaceobserver",
             "stars": 4326,
@@ -2130,7 +2130,7 @@
             "open_issues": 92,
             "owner": "protectwise",
             "repo": "troika",
-            "stars": 2000,
+            "stars": 2009,
             "topics": [
               "canvas",
               "data-visualization",
@@ -2159,7 +2159,7 @@
             "open_issues": 9,
             "owner": "seek-oss",
             "repo": "capsize",
-            "stars": 1736,
+            "stars": 1737,
             "topics": []
           },
           "first_seen": "2026-10-09T11:22:09.234Z"
@@ -2343,7 +2343,7 @@
             "open_issues": 9,
             "owner": "orling",
             "repo": "grapheme-splitter",
-            "stars": 983,
+            "stars": 982,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -2494,10 +2494,10 @@
             "language": "JavaScript",
             "license": null,
             "last_commit": "2026-11-29T02:19:23Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "foliojs",
             "repo": "brotli.js",
-            "stars": 538,
+            "stars": 539,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -2518,7 +2518,7 @@
             "open_issues": 21,
             "owner": "kekee000",
             "repo": "fonteditor-core",
-            "stars": 386,
+            "stars": 389,
             "topics": [
               "convert",
               "eot",
@@ -2907,7 +2907,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-08T16:08:45Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "foliojs",
             "repo": "unicode-properties",
             "stars": 60,
@@ -3497,11 +3497,11 @@
             "id": 11639637,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T20:06:47Z",
-            "open_issues": 422,
+            "last_commit": "2026-12-01T20:56:12Z",
+            "open_issues": 424,
             "owner": "fonttools",
             "repo": "fonttools",
-            "stars": 5341,
+            "stars": 5346,
             "topics": [
               "fonts",
               "opentype",
@@ -3621,7 +3621,7 @@
             "open_issues": 63,
             "owner": "googlefonts",
             "repo": "nanoemoji",
-            "stars": 331,
+            "stars": 336,
             "topics": []
           },
           "first_seen": "2026-10-09T11:22:09.234Z"
@@ -3921,7 +3921,7 @@
             "open_issues": 10,
             "owner": "harfbuzz",
             "repo": "uharfbuzz",
-            "stars": 117,
+            "stars": 118,
             "topics": [
               "cython",
               "fonts",
@@ -4196,6 +4196,27 @@
         },
         {
           "node_type": "item",
+          "title": "skia-pathops",
+          "description": "Python bindings for Skia's Path Ops library for Boolean operations on paths.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Python bindings for the Skia library's Path Ops",
+            "homepage": "https://skia.org/docs/dev/present/pathops/",
+            "id": 109835214,
+            "language": "Cython",
+            "license": "BSD-3-Clause",
+            "last_commit": "2026-02-16T10:21:26Z",
+            "open_issues": 15,
+            "owner": "fonttools",
+            "repo": "skia-pathops",
+            "stars": 65,
+            "topics": []
+          },
+          "first_seen": "2026-10-09T11:22:09.234Z"
+        },
+        {
+          "node_type": "item",
           "title": "UFO Extractor",
           "description": "Tools for extracting data from font binaries into UFO objects.",
           "children": [],
@@ -4235,27 +4256,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
-        },
-        {
-          "node_type": "item",
-          "title": "skia-pathops",
-          "description": "Python bindings for Skia's Path Ops library for Boolean operations on paths.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Python bindings for the Skia library's Path Ops",
-            "homepage": "https://skia.org/docs/dev/present/pathops/",
-            "id": 109835214,
-            "language": "Cython",
-            "license": "BSD-3-Clause",
-            "last_commit": "2026-02-16T10:21:26Z",
-            "open_issues": 15,
-            "owner": "fonttools",
-            "repo": "skia-pathops",
-            "stars": 62,
-            "topics": []
-          },
-          "first_seen": "2026-10-09T11:22:09.234Z"
         },
         {
           "node_type": "item",
@@ -4677,8 +4677,8 @@
             "id": 250296974,
             "language": "Ruby",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-30T10:14:41Z",
-            "open_issues": 25,
+            "last_commit": "2026-12-01T00:55:08Z",
+            "open_issues": 24,
             "owner": "fontist",
             "repo": "fontist",
             "stars": 48,
@@ -5044,7 +5044,7 @@
             "id": 132458286,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T16:01:13Z",
+            "last_commit": "2026-11-30T15:47:47Z",
             "open_issues": 34,
             "owner": "fonttools",
             "repo": "ufoLib2",
@@ -5108,10 +5108,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T19:05:00Z",
-                "open_issues": 1014,
+                "open_issues": 1016,
                 "owner": "fontforge",
                 "repo": "fontforge",
-                "stars": 8110,
+                "stars": 8114,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:41:52.376Z"
@@ -5149,8 +5149,8 @@
                 "id": 430681576,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T09:29:11Z",
-                "open_issues": 206,
+                "last_commit": "2026-12-01T16:19:42Z",
+                "open_issues": 208,
                 "owner": "fontra",
                 "repo": "fontra",
                 "stars": 867,
@@ -5248,7 +5248,7 @@
                 "id": 225787392,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T17:06:24Z",
+                "last_commit": "2026-11-30T17:06:25Z",
                 "open_issues": 65,
                 "owner": "justvanrossum",
                 "repo": "fontgoggles",
@@ -5427,7 +5427,7 @@
             "open_issues": 28,
             "owner": "khaledhosny",
             "repo": "ots",
-            "stars": 313,
+            "stars": 314,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -5465,7 +5465,7 @@
             "id": 731988198,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T14:11:14Z",
+            "last_commit": "2026-12-01T12:15:02Z",
             "open_issues": 154,
             "owner": "fonttools",
             "repo": "fontspector",
@@ -5496,7 +5496,7 @@
             "open_issues": 144,
             "owner": "twitter",
             "repo": "twemoji",
-            "stars": 17830,
+            "stars": 17829,
             "topics": [
               "emoji",
               "twemoji"
@@ -6043,7 +6043,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65346,
+            "stars": 65356,
             "topics": [
               "font",
               "font-awesome",
@@ -6075,10 +6075,10 @@
             "language": "JavaScript",
             "license": "OFL-1.1",
             "last_commit": "2026-11-29T08:23:33Z",
-            "open_issues": 97,
+            "open_issues": 96,
             "owner": "be5invis",
             "repo": "Iosevka",
-            "stars": 23433,
+            "stars": 23437,
             "topics": [
               "font",
               "iosevka",
@@ -6108,7 +6108,7 @@
             "open_issues": 150,
             "owner": "rsms",
             "repo": "inter",
-            "stars": 20132,
+            "stars": 20139,
             "topics": [
               "design",
               "font",
@@ -6133,7 +6133,7 @@
             "open_issues": 165,
             "owner": "adobe-fonts",
             "repo": "source-han-sans",
-            "stars": 17530,
+            "stars": 17536,
             "topics": [
               "cff",
               "cff2",
@@ -6164,7 +6164,7 @@
             "open_issues": 74,
             "owner": "adobe-fonts",
             "repo": "source-han-serif",
-            "stars": 9862,
+            "stars": 9869,
             "topics": [
               "cff",
               "cff2",
@@ -6195,7 +6195,7 @@
             "open_issues": 44,
             "owner": "i-tu",
             "repo": "Hasklig",
-            "stars": 5711,
+            "stars": 5712,
             "topics": [
               "afdko",
               "font",
@@ -6222,7 +6222,7 @@
             "open_issues": 121,
             "owner": "googlefonts",
             "repo": "noto-emoji",
-            "stars": 5169,
+            "stars": 5174,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -6264,7 +6264,7 @@
             "open_issues": 46,
             "owner": "RedHatOfficial",
             "repo": "Overpass",
-            "stars": 2106,
+            "stars": 2107,
             "topics": []
           },
           "first_seen": "2026-08-28T16:41:52.376Z"
@@ -6285,7 +6285,7 @@
             "open_issues": 43,
             "owner": "13rac1",
             "repo": "twemoji-color-font",
-            "stars": 1945,
+            "stars": 1946,
             "topics": [
               "color-emoji",
               "color-font",
@@ -7004,7 +7004,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T15:38:02.006Z",
+    "last_updated": "2026-12-01T22:45:37.592Z",
     "original_repository_info": {
       "archived": false,
       "description": "✏︎ Curated list about digital typography 🔥",
